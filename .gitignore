@@ -1,0 +1,8 @@
+.DS_Store
+.obsidian/
+claude/
+codex/
+未命名.md
+*.log
+.env
+.env.*
